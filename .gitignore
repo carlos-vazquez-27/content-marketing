@@ -1,0 +1,13 @@
+# Local working files — never committed
+_private/
+
+# Secrets and environment
+.env*
+*.local.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
